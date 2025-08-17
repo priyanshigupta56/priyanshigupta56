@@ -81,8 +81,7 @@
 
 ## 🌟 Featured Projects
 🔹 [Video Notes Extension](https://github.com/priyanshigupta56/video-note-extension) – Bookmark and save video timestamps effortlessly.  
-🔹 [Solar AI Rooftop](https://github.com/priyanshigupta56/solar-ai-rooftop) – AI-powered solar panel efficiency predictor.  
-🔹 [StayFinder (Airbnb Clone)](#) – Full-stack MERN app for property rentals.  
+🔹 [Solar AI Rooftop](https://github.com/priyanshigupta56/solar-ai-rooftop) – AI-powered solar panel efficiency predictor.   
 🔹 [GetMax Healthcare](#) – Workflow & Quality Management System for Healthcare RCM.  
 
 ---
